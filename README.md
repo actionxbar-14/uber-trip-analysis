@@ -143,21 +143,16 @@ The dashboard enables analysis of:
 ```text
 uber-trip-analysis/
 │
-├── datasets/
-│   ├── raw/
-│   └── processed/
-│
-├── powerbi/
+├── dashboard/
 │   ├── Uber_Trip_Analysis.pbix
-│   │
-│   └── Dashboard_Screenshots/
-│       ├── Overview_Analysis.png
-│       ├── Time_Analysis.png
-│       └── Details_Analysis.png
+│   
 │
-├── documentation/
-│   ├── Project_Overview.md
-│   └── DAX_Measures.md
+├── datasets/
+│   ├── dashboard_images
+│   └── Icons
+|   └── dashboard_details.docx
+|   └── Location Table.xlsx
+│   └── Uber Trip Details.xlsx
 │
 ├── README.md
 └── LICENSE

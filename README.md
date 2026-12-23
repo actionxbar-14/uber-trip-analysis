@@ -52,7 +52,7 @@ Provides a consolidated view of overall booking performance, revenue, trip dista
 - Pickup and drop-off location analysis.
 - Daily booking trends.
 
-![Overview_Analysis](datasets\dashboard_images\Overview_Analysis.png)
+
 ![Overview_ Analysis](datasets/dashboard_images/Overview_Analysis.png)
 
 ### 02. Time Analysis
@@ -64,7 +64,7 @@ Focuses on time-based booking trends and trip patterns to understand ride demand
 - Time-based trip distribution.
 - Daily and periodic demand patterns.
 
-![Time_Analysis](datasets\dashboard_images\Time_Analysis.png)
+![Time_Analysis](datasets/dashboard_images/Time_Analysis.png)
 
 ### 03. Details Analysis
 
@@ -75,7 +75,7 @@ Provides a detailed analytical perspective of trip-level information and operati
 - Booking-related information.
 - Operational and transactional metrics.
 
-![Details](datasets\dashboard_images\Details.png)
+![Details](datasets/dashboard_images/Details.png)
 
 ## 🔎 Analytical Areas
 
